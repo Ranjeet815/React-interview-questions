@@ -1,15 +1,14 @@
-import React, { useState } from 'react'
+import { useState } from "react"
 
 const CounterApp = () => {
-    const [count, setCount] = useState(0)
+    const [count, setCount] = useState(0);
+
     return (
-        <div>
-            <h1>Day one</h1>
+        <>
             <h1>{count}</h1>
-            <button onClick={() => setCount(count + 1)}>Increemnt</button>
-            <button onClick={() => setCount(count - 1)}>Decreements</button>
-        </div>
+            <button onClick={() => setCount(count + 1)}>Increemnet</button>
+            <button onClick={() => setCount(count - 1)}>Decreemnet</button>
+        </>
     )
 }
-
 export default CounterApp
